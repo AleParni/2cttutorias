@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal APE Física - Índice</title>
+    <style>
+        :root {
+            --primary: #2563eb; --primary-dark: #1d4ed8; --success: #16a34a;
+            --bg: #f8fafc; --card: #ffffff; --text: #1e293b; --text-light: #64748b;
+        }
+        body { 
+            font-family: 'Segoe UI', system-ui, sans-serif; 
+            background: var(--bg); 
+            color: var(--text); 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            min-height: 100vh; 
+            margin: 0; 
+        }
+        .container { 
+            max-width: 600px; 
+            width: 100%;
+            padding: 20px;
+            text-align: center;
+        }
+        .header { 
+            margin-bottom: 30px; 
+        }
+        .header h1 { 
+            color: var(--primary); 
+            margin-bottom: 10px; 
+        }
+        .header p { 
+            color: var(--text-light); 
+        }
+        .card { 
+            background: var(--card); 
+            padding: 40px; 
+            border-radius: 16px; 
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08); 
+        }
+        .menu-btn { 
+            display: block; 
+            width: 100%;
+            padding: 20px; 
+            margin: 15px 0; 
+            background: var(--primary); 
+            color: white; 
+            text-decoration: none; 
+            border-radius: 10px; 
+            font-weight: 600; 
+            font-size: 1.2rem;
+            transition: 0.3s; 
+            box-sizing: border-box;
+        }
+        .menu-btn:hover { 
+            background: var(--primary-dark); 
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(37, 99, 235, 0.3);
+        }
+        .menu-btn.mec { 
+            background: var(--success); 
+        }
+        .menu-btn.mec:hover { 
+            background: #15803d; 
+            box-shadow: 0 6px 15px rgba(22, 163, 74, 0.3);
+        }
+        .icon {
+            margin-right: 10px;
+            font-size: 1.4rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>🔬 Portal de Rutas APE</h1>
+            <p>Seleccioná el módulo al que querés ingresar</p>
+        </div>
+        
+        <div class="card">
+            <!-- Enlace al archivo ct.html que subiste -->
+            <a href="ct.html" class="menu-btn mec">
+                <span class="icon">⚙️</span> APE Física 2° EMS — Mecánica
+            </a>
+            
+            <!-- Si en el futuro subís el otro archivo (experimental.html), podés descomentar esta línea -->
+            <!-- 
+            <a href="experimental.html" class="menu-btn">
+                <span class="icon">⚡</span> APE Física Experimental
+            </a> 
+            -->
+        </div>
+    </div>
+
+</body>
+</html>
